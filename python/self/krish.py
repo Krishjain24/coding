@@ -70,3 +70,85 @@ for i in range(len(nums)):
 print(count)
  """
 
+""" def Factorial(n):
+    if (n==0 or n==1):
+        return 1
+    return n*Factorial(n-1)
+print(Factorial(5)) """
+
+""" a=[1,2,3,5,6,7,8,9]
+def IsInsert():
+    k=4 
+    index=3
+    a.append(None)
+    ptr=len(a) -2
+    while(ptr>=index):
+        a[ptr+1]=a[ptr]
+        ptr-=1
+    a[index]=k
+    print(a)
+
+def IsDelete():
+    index=3
+    ptr=index
+    
+
+ """
+
+# try:
+#     import sklearn
+#     from sklearn.linear_model import LinearRegression
+#     import numpy as np
+
+#     print(f"Success! scikit-learn version {sklearn.__version__} is installed.")
+
+#     # Quick sanity check with a simple model
+#     X = np.array([[1], [2], [3]])
+#     y = np.array([2, 4, 6])
+#     model = LinearRegression().fit(X, y)
+#     print(f"Test prediction for 4: {model.predict([[4]])[0]}")
+
+# except ImportError as e:
+#     print("scikit-learn is NOT installed.")
+#     print(f"Error details: {e}")
+
+s="dfghjkhgf erghjhgf dfghjhg hgfd hgfd tgfd"
+""" w= s.split("|")
+print(w) """
+
+nums = "6777133339"
+""" a=""
+for i in range(len(nums)):
+    if nums[i]==nums[i-1]==nums[i-2] :
+        if int(a)< int(nums[i]):
+            a=nums[i]*3
+print(a) """
+split = "6777133339"
+""" ans=""
+answer=""
+for i in range(len(split)-2):
+    if (split[i]==split[i+1]) and( split[i+1]==split[i+2]):
+        ans=split[i:i+3]
+        if ans>answer:
+            answer=ans
+print(ans)
+
+ """
+""" 
+nums1=[1,3,5] 
+nums2= [2,4,6]
+i=0
+j=0
+while (j<=(len(nums2)-1)) and (i<=(len(nums1)-1)):
+    if (nums1[i]<nums2[j]) and (nums1[i+1]>nums2[j]):
+        nums1.insert(i,nums2[j])
+        j+=1
+    else:
+        i+=1
+print(nums1) """
+
+nums=[1,2,3,4,5,6,7,8,9]
+print(nums[4::])
+
+
+    
